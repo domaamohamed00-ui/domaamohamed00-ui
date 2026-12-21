@@ -1,68 +1,102 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Adham Mohamed - AI Engineer" width="100%" />
+<!-- Header Banner (Obsidian Sleek Style) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0f13,50:181b22,100:0d0f13&height=175&section=header&text=Adham%20Mohamed&fontSize=44&fontColor=f4f4f5&fontAlignY=42&desc=AI%20Engineer%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Computer%20Vision&descSize=16&descColor=a1a1aa&descAlignY=66&animation=fadeIn" />
+
+<!-- Subtle Animated Subtitle -->
+<a href="https://github.com/domaamohamed00-ui">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=15&duration=3200&pause=1200&color=D4D4D8&center=true&vCenter=true&width=580&lines=Building+production+AI+%26+RAG+systems;Deep+Learning%2C+NLP%2C+LLMs+%26+Computer+Vision;Backed+by+Kafka%2C+Flink+%26+AWS+data+pipelines" alt="Typing SVG" />
+</a>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f1225?style=for-the-badge&logo=linkedin&logoColor=c4b5fd)](https://www.linkedin.com/in/adham-mohamed-397bb6390/)
-[![Email](https://img.shields.io/badge/Email-f8fafc?style=for-the-badge&logo=gmail&logoColor=0f1225)](mailto:domaamohamed00@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0f1225?style=for-the-badge&logo=github&logoColor=60a5fa)](https://github.com/domaamohamed00-ui)
+<!-- Clean Action Buttons -->
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-14161b?style=for-the-badge&logo=linkedin&logoColor=f4f4f5)](https://www.linkedin.com/in/adham-mohamed-397bb6390/)
+[![Email](https://img.shields.io/badge/EMAIL-f4f4f5?style=for-the-badge&logo=gmail&logoColor=0d0f13)](mailto:domaamohamed00@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-14161b?style=for-the-badge&logo=github&logoColor=f4f4f5)](https://github.com/domaamohamed00-ui)
 
-</div>
-
----
-
-### `// Stack & Tools`
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-171b36?style=flat-square&logo=python&logoColor=c4b5fd)
-![PyTorch](https://img.shields.io/badge/PyTorch-171b36?style=flat-square&logo=pytorch&logoColor=c4b5fd)
-![LangChain](https://img.shields.io/badge/LangChain-171b36?style=flat-square&logo=chainlink&logoColor=c4b5fd)
-![HuggingFace](https://img.shields.io/badge/Hugging_Face-171b36?style=flat-square&logo=huggingface&logoColor=c4b5fd)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-171b36?style=flat-square&logo=scikitlearn&logoColor=c4b5fd)
-![Pandas](https://img.shields.io/badge/Pandas-171b36?style=flat-square&logo=pandas&logoColor=c4b5fd)
-![NumPy](https://img.shields.io/badge/NumPy-171b36?style=flat-square&logo=numpy&logoColor=c4b5fd)
-![FastAPI](https://img.shields.io/badge/FastAPI-171b36?style=flat-square&logo=fastapi&logoColor=c4b5fd)
-![Docker](https://img.shields.io/badge/Docker-171b36?style=flat-square&logo=docker&logoColor=c4b5fd)
-![Git](https://img.shields.io/badge/Git-171b36?style=flat-square&logo=git&logoColor=c4b5fd)
-
-</div>
-
----
-
-### `// Activity & Stats`
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=domaamohamed00-ui&show_icons=true&bg_color=0f1225&border_color=2d335c&title_color=c4b5fd&icon_color=60a5fa&text_color=cbd5e1&border_radius=14&hide_border=false" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=domaamohamed00-ui&layout=compact&bg_color=0f1225&border_color=2d335c&title_color=c4b5fd&text_color=cbd5e1&border_radius=14&langs_count=6" />
 </div>
 
 <br/>
 
+### `01 / CORE AI & INTELLIGENCE`
+
+![PyTorch](https://img.shields.io/badge/PyTorch-14161b?style=flat-square&logo=pytorch&logoColor=e4e4e7)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-14161b?style=flat-square&logo=tensorflow&logoColor=e4e4e7)
+![NLP](https://img.shields.io/badge/NLP-14161b?style=flat-square&logo=openai&logoColor=e4e4e7)
+![LLMs](https://img.shields.io/badge/LLMs-14161b?style=flat-square&logo=huggingface&logoColor=e4e4e7)
+![RAG](https://img.shields.io/badge/RAG_Pipelines-14161b?style=flat-square&logo=chainlink&logoColor=e4e4e7)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-14161b?style=flat-square&logo=scikitlearn&logoColor=e4e4e7)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-14161b?style=flat-square&logo=keras&logoColor=e4e4e7)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-14161b?style=flat-square&logo=opencv&logoColor=e4e4e7)
+
+### `02 / BIG DATA, STREAMING & CLOUD`
+
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-14161b?style=flat-square&logo=apachekafka&logoColor=e4e4e7)
+![Apache Flink](https://img.shields.io/badge/Apache_Flink-14161b?style=flat-square&logo=apacheflink&logoColor=e4e4e7)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-14161b?style=flat-square&logo=apachespark&logoColor=e4e4e7)
+![AWS](https://img.shields.io/badge/AWS-14161b?style=flat-square&logo=amazonaws&logoColor=e4e4e7)
+![Python](https://img.shields.io/badge/Python-14161b?style=flat-square&logo=python&logoColor=e4e4e7)
+
+<br/>
+
+---
+
+### `SELECTED WORK`
+
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=domaamohamed00-ui&background=0f1225&border=2d335c&stroke=2d335c&ring=c4b5fd&fire=60a5fa&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=c4b5fd&sideLabels=94a3b8&dates=64748b&border_radius=14" />
+
+<a href="https://github.com/domaamohamed00-ui/academic-papers-rag">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=domaamohamed00-ui&repo=academic-papers-rag&bg_color=0d0f13&border_color=272a33&title_color=f4f4f5&icon_color=a1a1aa&text_color=a1a1aa&border_radius=12" />
+</a>
+<a href="https://github.com/domaamohamed00-ui/StaySignal-Enterprise-AI">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=domaamohamed00-ui&repo=StaySignal-Enterprise-AI&bg_color=0d0f13&border_color=272a33&title_color=f4f4f5&icon_color=a1a1aa&text_color=a1a1aa&border_radius=12" />
+</a>
+
+<br/>
+
+<a href="https://github.com/domaamohamed00-ui/cinetrack">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=domaamohamed00-ui&repo=cinetrack&bg_color=0d0f13&border_color=272a33&title_color=f4f4f5&icon_color=a1a1aa&text_color=a1a1aa&border_radius=12" />
+</a>
+
+</div>
+
+<details>
+<summary><b>Explore more repositories →</b></summary>
+<br/>
+
+| Repository | Domain |
+| :--- | :--- |
+| **[smart-road-damge-detection](https://github.com/domaamohamed00-ui/smart-road-damge-detection)** | Computer Vision |
+| **[spark-project](https://github.com/domaamohamed00-ui/spark-project)** | Big Data Processing |
+| **[smart_support_ai](https://github.com/domaamohamed00-ui/smart_support_ai)** | Applied AI & Support Automation |
+| **[egypt-gold-radar](https://github.com/domaamohamed00-ui/egypt-gold-radar)** | Data Tracking & Analytics |
+| **[task-manager-system](https://github.com/domaamohamed00-ui/task-manager-system)** | Software Engineering |
+
+</details>
+
+<br/>
+
+---
+
+### `METRICS & ACTIVITY`
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=domaamohamed00-ui&show_icons=true&bg_color=0d0f13&border_color=272a33&title_color=f4f4f5&icon_color=a1a1aa&text_color=d4d4d8&border_radius=12" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=domaamohamed00-ui&layout=compact&bg_color=0d0f13&border_color=272a33&title_color=f4f4f5&text_color=d4d4d8&border_radius=12&langs_count=6" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=domaamohamed00-ui&bg_color=0f1225&color=94a3b8&line=a78bfa&point=f8fafc&area=true&area_color=7c3aed&hide_border=false&border_color=2d335c&radius=14" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=domaamohamed00-ui&background=0d0f13&border=272a33&stroke=272a33&ring=e4e4e7&fire=d4d4d8&currStreakNum=ffffff&sideNums=f4f4f5&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a&border_radius=12" />
 </div>
 
----
-
-### `// Selected Work`
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[academic-papers-rag](https://github.com/domaamohamed00-ui/academic-papers-rag)** | A Retrieval-Augmented Generation system for querying academic papers. | `Python` `RAG` `LLM` |
-| **Project 2 (غيّر الاسم)** | وصف قصير للمشروع التاني (مثلاً مشروع الـ e-commerce اللي ظاهر عندك). | `Python` `ML` |
-| **Project 3 (غيّر الاسم)** | وصف قصير في سطر واحد للمشروع التالت. | `AI` `API` |
-
----
+<br/>
 
 <div align="center">
-  <sub>Built with focus &amp; caffeine · <b>domaamohamed00-ui</b></sub>
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=domaamohamed00-ui&bg_color=0d0f13&color=a1a1aa&line=e4e4e7&point=ffffff&area=true&area_color=272a33&hide_border=false&border_color=272a33&radius=12" />
 </div>
 
+<!-- Subtle Footer Wave -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0f13,50:181b22,100:0d0f13&height=36&section=footer&text=Available%20for%20Collaboration%20%C2%B7%20domaamohamed00-ui&fontSize=12&fontColor=71717a" />
