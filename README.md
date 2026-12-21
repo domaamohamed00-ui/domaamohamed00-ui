@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Banner (Obsidian Sleek Style) -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0f13,50:181b22,100:0d0f13&height=175&section=header&text=Adham%20Mohamed&fontSize=44&fontColor=f4f4f5&fontAlignY=42&desc=AI%20Engineer%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Computer%20Vision&descSize=16&descColor=a1a1aa&descAlignY=66&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0f13,50:181b22,100:0d0f13&height=175&section=header&text=Adham%20Mohamed&fontSize=44&fontColor=f4f4f5&fontAlignY=42&desc=AI%20Engineer%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Data%20Engineering&descSize=16&descColor=a1a1aa&descAlignY=66&animation=fadeIn" />
 
 <!-- Subtle Animated Subtitle -->
 <a href="https://github.com/domaamohamed00-ui">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=15&duration=3200&pause=1200&color=D4D4D8&center=true&vCenter=true&width=580&lines=Building+production+AI+%26+RAG+systems;Deep+Learning%2C+NLP%2C+LLMs+%26+Computer+Vision;Backed+by+Kafka%2C+Flink+%26+AWS+data+pipelines" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=15&duration=3200&pause=1200&color=D4D4D8&center=true&vCenter=true&width=600&lines=Building+production+AI%2C+LLM+%26+RAG+systems;Deep+Learning%2C+NLP%2C+LangChain+%26+Computer+Vision;Scalable+Data+Pipelines+%7C+Kafka%2C+Flink%2C+Spark+%26+Cloud" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -23,6 +23,7 @@
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-14161b?style=flat-square&logo=pytorch&logoColor=e4e4e7)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-14161b?style=flat-square&logo=tensorflow&logoColor=e4e4e7)
+![LangChain](https://img.shields.io/badge/LangChain-14161b?style=flat-square&logo=langchain&logoColor=e4e4e7)
 ![NLP](https://img.shields.io/badge/NLP-14161b?style=flat-square&logo=openai&logoColor=e4e4e7)
 ![LLMs](https://img.shields.io/badge/LLMs-14161b?style=flat-square&logo=huggingface&logoColor=e4e4e7)
 ![RAG](https://img.shields.io/badge/RAG_Pipelines-14161b?style=flat-square&logo=chainlink&logoColor=e4e4e7)
@@ -30,13 +31,30 @@
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-14161b?style=flat-square&logo=keras&logoColor=e4e4e7)
 ![Computer Vision](https://img.shields.io/badge/Computer_Vision-14161b?style=flat-square&logo=opencv&logoColor=e4e4e7)
 
-### `02 / BIG DATA, STREAMING & CLOUD`
+### `02 / BIG DATA, STREAMING & PIPELINES`
 
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-14161b?style=flat-square&logo=apachekafka&logoColor=e4e4e7)
 ![Apache Flink](https://img.shields.io/badge/Apache_Flink-14161b?style=flat-square&logo=apacheflink&logoColor=e4e4e7)
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-14161b?style=flat-square&logo=apachespark&logoColor=e4e4e7)
+![Apache Hadoop](https://img.shields.io/badge/Apache_Hadoop-14161b?style=flat-square&logo=apachehadoop&logoColor=e4e4e7)
+![Apache Hive](https://img.shields.io/badge/Apache_Hive-14161b?style=flat-square&logo=apachehive&logoColor=e4e4e7)
+![Apache NiFi](https://img.shields.io/badge/Apache_NiFi-14161b?style=flat-square&logo=apachenifi&logoColor=e4e4e7)
+![Apache Sqoop](https://img.shields.io/badge/Apache_Sqoop-14161b?style=flat-square&logo=apache&logoColor=e4e4e7)
+![ETL](https://img.shields.io/badge/ETL-14161b?style=flat-square&logo=databricks&logoColor=e4e4e7)
+![ELT](https://img.shields.io/badge/ELT-14161b?style=flat-square&logo=dbt&logoColor=e4e4e7)
+
+### `03 / CLOUD, WAREHOUSING & DATABASES`
+
 ![AWS](https://img.shields.io/badge/AWS-14161b?style=flat-square&logo=amazonaws&logoColor=e4e4e7)
+![Microsoft Fabric & Azure](https://img.shields.io/badge/Azure_%2F_Fabric-14161b?style=flat-square&logo=microsoftazure&logoColor=e4e4e7)
+![Snowflake](https://img.shields.io/badge/Snowflake-14161b?style=flat-square&logo=snowflake&logoColor=e4e4e7)
+![SQL](https://img.shields.io/badge/SQL-14161b?style=flat-square&logo=postgresql&logoColor=e4e4e7)
+![NoSQL](https://img.shields.io/badge/NoSQL-14161b?style=flat-square&logo=mongodb&logoColor=e4e4e7)
+
+### `04 / LANGUAGES & INFRASTRUCTURE`
+
 ![Python](https://img.shields.io/badge/Python-14161b?style=flat-square&logo=python&logoColor=e4e4e7)
+![Docker](https://img.shields.io/badge/Docker-14161b?style=flat-square&logo=docker&logoColor=e4e4e7)
 
 <br/>
 
@@ -79,7 +97,15 @@
 
 ---
 
-### `METRICS & ACTIVITY`
+### `CONTRIBUTION ACTIVITY`
+
+<div align="center">
+  <img width="98%" src="https://ghchart.rshah.org/26a641/domaamohamed00-ui" alt="GitHub Contribution Graph" />
+</div>
+
+<br/>
+
+### `METRICS & STATS`
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=domaamohamed00-ui&show_icons=true&bg_color=0d0f13&border_color=272a33&title_color=f4f4f5&icon_color=a1a1aa&text_color=d4d4d8&border_radius=12" />
